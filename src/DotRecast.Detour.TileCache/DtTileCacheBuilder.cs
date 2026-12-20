@@ -1519,8 +1519,8 @@ namespace DotRecast.Detour.TileCache
                     {
                         // The edge segment was added, remove it.
                         edges[i * 3] = edges[(nedges - 1) * 3];
-                        edges[i * 3 + 1] = edges[(nedges - 1) * 3] + 1;
-                        edges[i * 3 + 2] = edges[(nedges - 1) * 3] + 2;
+                        edges[i * 3 + 1] = edges[(nedges - 1) * 3 + 1];
+                        edges[i * 3 + 2] = edges[(nedges - 1) * 3 + 2];
                         --nedges;
                         match = true;
                         --i;
